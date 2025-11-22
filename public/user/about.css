@@ -1,0 +1,232 @@
+/* =====================================
+   RESET & BASE STYLES
+   ===================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Alex Brush", sans-serif;
+  color: #2b2b2b;
+  line-height: 1.6;
+  background: #f8f5f3;
+}
+
+/* =====================================
+   HEADER & NAVIGATION
+   ===================================== */
+.site-header {
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 30px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #444;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.main-nav a:hover {
+  color: #000;
+}
+
+/* =====================================
+   INTRO SECTION
+   ===================================== */
+.intro {
+  text-align: center;
+  padding: 60px 20px 80px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.divider {
+  width: 1px;
+  height: 60px;
+  background: #888;
+  margin: 0 auto 70px;
+}
+
+.intro h1 {
+  font-size: 20px;
+  letter-spacing: 3px;
+  font-weight: 400;
+}
+
+/* =====================================
+   CONTENT BLOCKS (GAMBAR & TEKS)
+   ===================================== */
+.content-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 20px;
+}
+
+.content-block.reverse { 
+   flex-direction: row-reverse;
+}
+
+
+.content-block .text {
+  flex: 1;
+}
+
+.content-block .text h2 {
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.content-block .text p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.content-block .image {
+  flex: 1;
+}
+
+.content-block .image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 50px;
+}
+
+/* =====================================
+   AWARDS SECTION
+   ===================================== */
+.awards-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+.awards-section .image,
+.awards-section .awards {
+  flex: 1;
+}
+
+.awards-section .image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.awards-section h2 {
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.awards-section ul {
+  list-style: none;
+}
+
+.awards-section li {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   CONTACT SECTION
+   ===================================== */
+.contact-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f8f5f3;
+}
+
+.contact-section h1 {
+  font-size: 20px;
+  letter-spacing: 3px;
+  font-weight: 400;
+  margin-bottom: 80px;
+}
+
+.contact-section .contact-subtitle {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.contact-section .contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  font-size: 14px;
+  color: #444;
+  letter-spacing: 1px;
+}
+
+/* =====================================
+   FOOTER
+   ===================================== */
+.footer {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.footer .divider {
+  height: 60px;
+  width: 1px;
+  background: #999;
+  margin: 0 auto 30px;
+}
+
+.footer p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #444;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+   ===================================== */
+@media (max-width: 900px) {
+  .content-block,
+  .awards-section {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .content-block:nth-child(even) {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-section .contact-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

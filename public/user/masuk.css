@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Alex Brush", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url("/storage/images/download.jpeg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.auth-wrapper {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(8px);
+}
+
+.auth-container {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 50px 70px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+    width: 420px;
+}
+
+.form-box h2 {
+    color: #582c33;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.form-box p {
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #582c33;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background-color: #783e46;
+}
+
+.switch-text {
+    margin-top: 20px;
+    color: #333;
+}
+
+.switch-text a {
+    color: #582c33;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.switch-text a:hover {
+    text-decoration: underline;
+}
+
+/* HOME PAGE */
+.home-bg {
+    background: #f9f8f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-container {
+    text-align: center;
+}
+
+.logout-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #582c33;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.logout-btn:hover {
+    background: #783e46;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .auth-container {
+        width: 90%;
+        padding: 40px 30px;
+    }
+}

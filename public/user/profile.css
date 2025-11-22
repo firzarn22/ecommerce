@@ -1,0 +1,138 @@
+body {
+  background-color: #f6f5f2;
+  font-family: 'Alex Brush', sans-serif;
+  color: #582C33;
+  margin: 0;
+  padding: 40px 0;
+}
+
+.profile-wrapper {
+  width: 700px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  padding: 40px 60px;
+}
+
+/* HEADER */
+.profile-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile-header img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #b7b89f;
+  object-fit: cover;
+}
+
+.profile-header h1 {
+  margin-top: 15px;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* TAB MENU */
+.tab-menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e0dfdc;
+}
+
+.tab-menu button {
+  background: none;
+  border: none;
+  font-size: 17px;
+  color: #888;
+  cursor: pointer;
+  padding: 8px 15px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.tab-menu button.active {
+  color: #582C33;
+  border-bottom: 2px solid #582C33;
+  font-weight: 600;
+}
+
+/* TAB CONTENT */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* INFORMASI DIRI */
+.info-section {
+  background: #f9f8f5;
+  padding: 20px 25px;
+  border-radius: 10px;
+  line-height: 1.8;
+  font-size: 15px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.04);
+}
+
+.info-section p strong {
+  display: inline-block;
+  width: 140px;
+  color: #582C33;
+}
+
+/* AKTIVITAS */
+.activity-section {
+  background: #f9f8f5;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.04);
+}
+
+.order-card {
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.order-card h4 {
+  font-size: 16px;
+  margin: 0 0 5px;
+  color: #582C33;
+}
+
+.order-status {
+  font-weight: 500;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.status-payment { color: #d19c4c; }
+.status-shipping { color: #4c8bd1; }
+.status-delivered { color: #4cad69; }
+
+/* LOGOUT BUTTON */
+.logout-btn {
+  display: block;
+  margin: 35px auto 0;
+  background: #b55d5d;
+  color: #fff;
+  border: none;
+  padding: 10px 35px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #d17474;
+  transform: scale(1.03);
+}

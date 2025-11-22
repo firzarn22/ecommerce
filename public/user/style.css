@@ -1,0 +1,576 @@
+/* =========================
+   Header Layout
+   ========================= */
+.site-header {
+    padding: 15px 30px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 6px 6px 9px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================
+   Logo Text Styles
+   ========================= */
+.site-logo-text {
+    font-family: "Alex Brush", serif;
+    font-size: 48px; /* tinggi logo setara gambar 48px */
+    font-weight: 600;
+    color: #582c33; /* dari palet colorhunt */
+    letter-spacing: 1.2px;
+    margin: 0;
+    line-height: 1;
+    user-select: none;
+}
+
+/* =========================
+   Header Right Section
+   ========================= */
+.header-right {
+    display: flex;
+    /* align-items: flex-start; */
+    align-items: center;
+    gap: 80px;
+}
+
+.header-icons {
+    display: flex;
+    gap: 18px;
+    margin-top: -20px; /* naik sedikit */
+    margin-right: -210px;
+}
+
+.icon-link {
+    font-size: 18px;
+    color: #777c6d;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.icon-link:hover {
+    color: #b7b89f;
+}
+
+/* Menu tetap di bawah ikon */
+/* .main-navigation {
+    margin-top: 20px;
+} */
+
+.main-navigation .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.main-navigation a {
+    color: #111;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.main-navigation a:hover {
+    color: #666;
+}
+
+/* =========================
+   Simple Banner Section
+   ========================= */
+.banner {
+    background-color: #fff; /* sama dengan header */
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    padding: 100px 20px;
+    color: #777c6d;
+}
+
+.banner h1 {
+    font-family: "Alex Brush", serif;
+    font-size: 40px;
+    font-weight: 600;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   Product Grid Styles
+   ========================= */
+
+body {
+    background-color: #eee;
+    font-family: "Alex Brush", sans-serif;
+    margin: 0;
+    color: black;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 60px 80px;
+    background-color: #f6f5f2;
+}
+
+.product-card {
+    text-align: center;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Image Wrapper */
+.image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.image-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* Add to Cart Button (muncul saat hover) */
+.add-to-cart {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #babdb3e6; /* warna utama dari palet */
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    font-size: 14px;
+    border-radius: 25px;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.image-wrapper:hover .add-to-cart {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+/* Product Info */
+.product-card h3 {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 12px 10px 5px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.product-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .product-grid {
+        padding: 40px 20px;
+        grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    }
+}
+
+/* =========================
+   Categories Section
+   ========================= */
+.categories-section {
+    text-align: center;
+    padding: 30px 30px;
+    background-color: #f9f8f5;
+}
+
+.categories-title {
+    font-family: "Alex Brush", serif;
+    font-size: 36px;
+    color: #582c33;
+    margin-bottom: 10px;
+    margin-top: 0px;
+}
+
+.categories-subtitle {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+
+.categories-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.category-card {
+    position: relative;
+    width: 340px;
+    height: 420px;
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(80%);
+    transition: filter 0.3s ease;
+}
+
+.category-card:hover img {
+    filter: brightness(60%);
+}
+
+/* =========================
+   Category Card Overlay Tengah
+   ========================= */
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(88, 44, 51, 0);
+    color: #fff;
+    text-align: center;
+    transition: background 0.3s ease;
+    padding: 0; /* hilangkan padding biar simetris */
+}
+
+.category-card:hover .overlay {
+    background: rgba(88, 44, 51, 0.6);
+}
+
+.overlay h3 {
+    font-size: 22px;
+    font-family: "Alex Brush", serif;
+    letter-spacing: 1px;
+    margin: 0; /* hilangkan margin default agar posisi benar-benar di tengah */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+.category-card:hover .overlay h3 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .category-card {
+        width: 90%;
+        height: 300px;
+    }
+
+    .categories-title {
+        font-size: 28px;
+    }
+}
+
+/* =========================
+   Catalog Page Scoped Styles
+   ========================= */
+.catalog-page {
+    font-family: "Alex Brush", serif;
+    background-color: #f3f0ee;
+    color: #111;
+}
+
+/* Supaya elemen di dalam page saja yang diatur */
+.catalog-page * {
+    box-sizing: border-box;
+}
+
+/* =========================
+   Split Hero Section
+   ========================= */
+.catalog-page .split-hero {
+    display: flex;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 455px;
+    overflow: hidden;
+}
+
+.catalog-page .hero-left {
+    flex: 2;
+    background-color: #866b48;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px;
+}
+
+.catalog-page .hero-right {
+    flex: 3;
+}
+
+.catalog-page .hero-left h1 {
+    font-family: "Alex Brush", serif;
+    font-size: 5rem;
+    letter-spacing: 5px;
+    font-weight: lighter;
+    margin-bottom: 5px;
+}
+
+.catalog-page .hero-left p {
+    font-size: 0.9rem;
+    max-width: 400px;
+    line-height: 1.5;
+}
+
+.catalog-page .hero-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsive Split */
+@media (max-width: 900px) {
+    .catalog-page .split-hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .catalog-page .hero-left {
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+}
+
+/* =========================
+   Elegant Catalog Grid
+   ========================= */
+body {
+    background: #f5f2ef;
+    font-family: "Alex Brush", serif;
+    margin: 0;
+    padding: 0;
+}
+
+.catalog {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    padding: 60px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.catalog .card {
+    position: relative;
+    flex: 1;
+    border-radius: 12px;
+    overflow: hidden;
+    /*cursor: pointer;*/
+    background: rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/*.catalog .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}*/
+
+.catalog .card img {
+    width: 100%;
+    height: 360px; /* tinggi cukup agar gambar tidak terpotong */
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    /*transition: transform 0.5s ease;*/
+}
+
+/*.catalog .card:hover img {
+    transform: scale(1.03);
+}*/
+
+/* Overlay bagian bawah */
+.catalog .info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 43px; /* area transparan */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        to top,
+        rgba(255, 255, 255, 0.7),
+        rgba(255, 255, 255, 0.15)
+    );
+    backdrop-filter: blur(8px);
+    font-size: 1.6rem;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-shadow: 0 1px 2px rgba(99, 53, 53, 0.2);
+}
+
+/* =========================
+   Gallery Section
+   ========================= */
+.catalog-page .gallery-section {
+    text-align: center;
+    padding: 50px;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.catalog-page .gallery-section h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.catalog-page .gallery-section p {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 60px;
+}
+
+.catalog-page .gallery-section span {
+    color: #1a1a1a;
+    font-weight: 500;
+}
+
+/* Gallery Grid */
+.catalog-page .gallery {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 24px;
+}
+
+.gallery .no-products {
+    grid-column: 1 / -1; /* span semua kolom */
+}
+
+.catalog-page .gallery img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.catalog-page .gallery img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive Gallery */
+@media (max-width: 1200px) {
+    .catalog-page .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .catalog-page .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalog-page .gallery-section {
+        padding: 60px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .catalog-page .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   Features Section
+   ========================= */
+.catalog-page .features-section {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f8f5f3;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.catalog-page .feature {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: scale(0.8);
+}
+
+/* Samakan ukuran semua ikon */
+.catalog-page .feature img {
+    width: 120px; /* bisa ubah 100–130px sesuai tampilan */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Teks di bawah ikon */
+.catalog-page .feature p {
+    font-family: "Alex Brush", serif;
+    font-size: 20px;
+    color: #222;
+    margin-top: 10px;
+}
+
+.site-footer {
+    padding: 24px 16px;
+    border-top: 1px solid #eee;
+}
+.site-footer .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+.site-footer .footer-nav a {
+    margin-left: 12px;
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+.site-footer .footer-nav a:hover {
+    opacity: 1;
+}
